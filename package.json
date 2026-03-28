@@ -1,0 +1,25 @@
+{
+  "name": "static-site-kit",
+  "version": "1.0.0",
+  "description": "Modern static site starter kit",
+  "scripts": {
+    "dev": "npx serve src",
+    "build": "npm run clean && npm run copy && npm run optimize",
+    "clean": "rm -rf dist && mkdir -p dist",
+    "copy": "cp -r src/* dist/",
+    "optimize": "echo 'Build complete. Add minification if needed.'",
+    "preview": "npx serve dist"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  },
+  "keywords": [
+    "static-site",
+    "starter-kit",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT"
+}
